@@ -1,4 +1,4 @@
-=== Qnom for WooCommerce ===
+=== Qnom  ===
 Contributors: qnom
 Tags: woocommerce, payment gateway, bank transfer
 Requires at least: 6.5
