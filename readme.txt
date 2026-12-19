@@ -8,7 +8,7 @@ Requires PHP: 7.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Accept bank-transfer payments through Qnom from WooCommerce.
+Payments gateway for online stores, new and easy.
 
 == Description ==
 
@@ -61,5 +61,5 @@ The plugin supports the classic WooCommerce checkout. It does not currently regi
 
 == Changelog ==
 
-= 1.0.0 =
+= 1.0.1 =
 * Initial release.
