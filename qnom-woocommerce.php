@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Qnom Payment Gateway
  * Description: Adds Qnom bank-transfer checkout to WooCommerce. Free: $0.50 per confirmed successful payment. Pro: $0.30 per confirmed successful payment plus a $25 monthly subscription. Usage fees are invoiced weekly; incomplete and cancelled orders are not charged, and Qnom does not deduct fees from the buyer's transfer.
- * Version: 1.0.1
+ * Version: 1.0.4
  * Requires Plugins: woocommerce
  * Text Domain: qnom-for-woocommerce
  * License: GPLv2 or later
