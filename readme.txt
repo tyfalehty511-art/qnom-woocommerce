@@ -61,5 +61,5 @@ The plugin supports the classic WooCommerce checkout. It does not currently regi
 
 == Changelog ==
 
-= 1.0.3 =
+= 1.0.4 =
 * Initial release.
